@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Kedai Soto Banjar Acil Imah - 2510020010</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Kedai Soto <span>Banjar</span></a>
+        <button class="hamburger" id="hamburger">&#9776;</button>
+        <nav>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a class="aktif" href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+        <section>
+            <h2 class="judul-bagian">Lokasi Cabang</h2>
+            <table class="tabel-produk">
+                <caption>Daftar Lokasi Cabang Kedai Soto Banjar Acil Imah</caption>
+                <thead>
+                    <tr>
+                        <th>Kategori</th>
+                        <th>Nama Cabang</th>
+                        <th>Alamat</th>
+                        <th>Jam Buka</th>
+                        <th>Telepon</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Kalimantan Selatan</td>
+                        <td>Cabang Banjarmasin</td>
+                        <td>Jl. Ahmad Yani, Banjarmasin</td>
+                        <td>08.00 - 17.00 WITA</td>
+                        <td>0878-1001-2464</td>
+                    </tr>
+                    <tr>
+                        <td>Cabang Sungai Andai</td>
+                        <td>Jl. Sungai Andai, Banjarmasin</td>
+                        <td>08.00 - 17.00 WITA</td>
+                        <td>0878-1001-2464</td>
+                    </tr>
+                    <tr>
+                        <td>Kalimantan Selatan</td>
+                        <td>Cabang Banjarbaru</td>
+                        <td>Jl. A. Yani, Banjarbaru</td>
+                        <td>08.00 - 15.00 WITA</td>
+                        <td>0878-1001-2464</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                    
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2 class="judul-bagian">Formulir Kritik dan Saran</h2>
+            <form class="form-pesan" action="#" method="post">
+                <fieldset>
+                    <legend>Data Pengunjung</legend>
+                    <p>
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+                    </p>
+                    <p>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Kritik dan Saran</legend>
+                    <p>
+                        <label for="kategori">Kategori Pesan</label>
+                        <select id="kategori" name="kategori" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="kritik">Kritik</option>
+                            <option value="saran">Saran</option>
+                            <option value="pertanyaan">Pertanyaan</option>
+                        </select>
+                    </p>
+                    <p>
+                        Penilaian Pelayanan:<br>
+                        <input type="radio" id="nilai1" name="penilaian" value="1" required>
+                        <label for="nilai1">1</label>
+                        <input type="radio" id="nilai2" name="penilaian" value="2">
+                        <label for="nilai2">2</label>
+                        <input type="radio" id="nilai3" name="penilaian" value="3">
+                        <label for="nilai3">3</label>
+                        <input type="radio" id="nilai4" name="penilaian" value="4">
+                        <label for="nilai4">4</label>
+                        <input type="radio" id="nilai5" name="penilaian" value="5">
+                        <label for="nilai5">5</label>
+                    </p>
+                    <p>
+                        <label for="saran">Kritik dan Saran Anda</label>
+                        <textarea id="saran" name="saran" rows="4" placeholder="Tuliskan pesan Anda..." required></textarea>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="persetujuan" name="persetujuan" required>
+                        <label for="persetujuan">Saya bersedia dihubungi kembali.</label>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Kirim</button>
+                <button type="reset">Ulangi</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Alamat: Banjarmasin, Kalimantan Selatan</p>
+        <p>WhatsApp: <a href="https://wa.me/6287810012464" target="_blank">0878-1001-2464</a></p>
+        <p>Nama: Hairil Abdi</p>
+        <p>NIM: 2510020010</p>
+        <p>&copy; 2026 Kedai Soto Banjar Acil Imah</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
